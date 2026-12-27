@@ -1,0 +1,48 @@
+.articleTableWrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0 24px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.articleTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.articleTable th,
+.articleTable td {
+  padding: 11px 13px;
+  text-align: left;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.articleTable th {
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.articleTable td:first-child {
+  font-weight: 700;
+}
+
+.blogCardTitle {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 0 0 9px;
+}
+
+.blogCardMeta {
+  min-height: 0 !important;
+  margin: 0 0 13px !important;
+  font-size: 10px !important;
+  color: #8993a6 !important;
+}
+
+.blogCardLink {
+  text-decoration: none;
+}

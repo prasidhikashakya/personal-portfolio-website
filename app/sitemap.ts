@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { blogPosts } from "@/content/blog-posts";
 import { siteConfig } from "@/lib/site-config";
 
 const publicPages = [
@@ -12,9 +13,16 @@ const publicPages = [
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return publicPages.map(({ path, priority }) => ({
+  const staticPages = publicPages.map(({ path, priority }) => ({
     url: new URL(path, `${siteConfig.siteUrl}/`).toString(),
-    changeFrequency: "monthly",
+    changeFrequency: "monthly" as const,
     priority,
   }));
+  const articles = blogPosts.map((post) => ({
+    url: new URL(`/blog/${post.slug}`, `${siteConfig.siteUrl}/`).toString(),
+    lastModified: new Date(`${post.publishedAt}T00:00:00.000Z`),
+    changeFrequency: "yearly" as const,
+    priority: 0.6,
+  }));
+  return [...staticPages, ...articles];
 }
