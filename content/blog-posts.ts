@@ -4,6 +4,8 @@ export type BlogPost = {
   author: string;
   publishedAt: string;
   excerpt: string;
+  image: string;
+  imageAlt: string;
   seoTitle: string;
   metaDescription: string;
   body: string;
@@ -16,6 +18,8 @@ export const blogPosts: BlogPost[] = [
     author: "Prasidhika Shakya",
     publishedAt: "2026-12-27",
     excerpt: "A practical guide to helping small businesses in Nepal get found, earn trust and turn digital marketing into more enquiries and sales.",
+    image: "/images/digital-marketing-strategies-nepal.webp",
+    imageAlt: "Digital marketing strategies for small businesses in Nepal, by Prasidhika Shakya",
     seoTitle: "Digital Marketing Strategies for Small Businesses in Nepal",
     metaDescription: "Practical digital marketing strategies for small businesses in Nepal, from local SEO and social media to lead generation, AI tools, ads and a 30-day plan.",
     body: `Running a small business in Nepal isn’t easy. You might own a clothing store in Kathmandu, a restaurant in Pokhara or an online shop you run from home, and the problem is often the same: getting the right people to notice you.
