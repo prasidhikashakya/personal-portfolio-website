@@ -1,4 +1,4 @@
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://example.com").replace(/\/$/, "");
+const siteUrl = "https://www.prasidhikashakya.com.np";
 
 export const siteConfig = {
   name: "Prasidhika Shakya",
