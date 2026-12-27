@@ -1,9 +1,28 @@
+import type { ReactNode } from "react";
+import Link from "next/link";
 import styles from "./blog-post-content.module.css";
 
 type Props = { markdown: string };
 
 function parseTableRow(line: string) {
   return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+}
+
+function renderInline(text: string, prefix: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(text))) {
+    if (match.index > lastIndex) parts.push(text.slice(lastIndex, match.index));
+    const [, label, href] = match;
+    parts.push(href.startsWith("/")
+      ? <Link key={`${prefix}-${match.index}`} href={href}>{label}</Link>
+      : <a key={`${prefix}-${match.index}`} href={href} target="_blank" rel="noopener noreferrer">{label}</a>);
+    lastIndex = pattern.lastIndex;
+  }
+  if (lastIndex < text.length) parts.push(text.slice(lastIndex));
+  return parts.length ? parts : [text];
 }
 
 export function BlogPostContent({ markdown }: Props) {
@@ -44,14 +63,16 @@ export function BlogPostContent({ markdown }: Props) {
         items.push(item[2]);
         index += 1;
       }
-      blocks.push(ordered ? <ol key={key++}>{items.map((item, itemIndex) => <li key={itemIndex}>{item}</li>)}</ol> : <ul key={key++}>{items.map((item, itemIndex) => <li key={itemIndex}>{item}</li>)}</ul>);
+      const listKey = key++;
+      blocks.push(ordered ? <ol key={listKey}>{items.map((item, itemIndex) => <li key={itemIndex}>{renderInline(item, `ol-${listKey}-${itemIndex}`)}</li>)}</ol> : <ul key={listKey}>{items.map((item, itemIndex) => <li key={itemIndex}>{renderInline(item, `ul-${listKey}-${itemIndex}`)}</li>)}</ul>);
       continue;
     }
 
     const paragraph = [line];
     index += 1;
     while (index < lines.length && lines[index].trim() && !/^(#{2,3})\s+/.test(lines[index].trim()) && !/^(-|\d+\.)\s+/.test(lines[index].trim()) && !lines[index].trim().startsWith("|")) paragraph.push(lines[index++].trim());
-    blocks.push(<p key={key++}>{paragraph.join(" ")}</p>);
+    const text = paragraph.join(" ");
+    blocks.push(<p key={key}>{renderInline(text, `p-${key++}`)}</p>);
   }
 
   return <>{blocks}</>;

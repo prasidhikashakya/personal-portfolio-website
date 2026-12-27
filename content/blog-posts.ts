@@ -29,7 +29,7 @@ Posting now and then won’t fix that. You need to know who you’re trying to r
 Before people contact you or buy anything, many will search your name to check what you sell, what it costs and what others say about you. Make sure they find clear answers.
 
 - Set up a website.
-- Claim your Google Business Profile and fill it in properly.
+- Claim your [Google Business Profile](https://support.google.com/business/answer/3039617) and fill it in properly.
 - Create accounts on the social platforms your customers use.
 - Keep your phone number, address and opening hours accurate everywhere.
 - Use the same logo, colours and business description across all of them.
@@ -71,7 +71,7 @@ Local SEO helps you appear for searches tied to a place. A marketing agency in K
 
 ### Answer the questions people search for
 
-Helpful articles can bring in visitors from Google. A travel agency could write about trekking preparation. A marketing consultant could explain how to run a first Facebook ad. Start with the questions customers already ask you.
+Helpful articles can bring in visitors from Google. A travel agency could write about trekking preparation. A marketing consultant could explain how to run a first Facebook ad. Start with the questions customers already ask you. Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) is a useful reference for making pages easier for search engines to understand.
 
 ## 4. Publish content that helps people decide
 
@@ -97,7 +97,7 @@ End your pages and posts with a clear step, such as “Send us a message”, “
 
 ### Make messaging easy
 
-Many customers in Nepal like to ask a question before they buy. Offer WhatsApp or Messenger, and reply quickly.
+Some customers in Nepal prefer to ask a question before they buy. Offer WhatsApp or Messenger, and reply quickly.
 
 ### Build a landing page
 
@@ -134,7 +134,7 @@ If you don’t measure anything, you can’t tell which efforts are wasted.
 | Email | Opens, clicks and replies |
 | Online sales | Orders and revenue |
 
-Google Analytics, Google Search Console, Meta Business Suite and your ad dashboards will show most of this. If your Instagram posts get plenty of likes but hardly any enquiries, try a clearer call to action or content that’s closer to what you sell.
+Google Analytics, [Google Search Console](https://search.google.com/search-console/about), Meta Business Suite and your ad dashboards will show most of this. If your Instagram posts get plenty of likes but hardly any enquiries, try a clearer call to action or content that’s closer to what you sell.
 
 ## 10. Follow a simple 30-day plan
 
@@ -168,9 +168,9 @@ Look at your traffic, engagement and enquiries. Note which posts did best and us
 
 ## How Prasidhika Shakya can help
 
-When you’re busy running a business, it’s hard to know where to begin with marketing. Prasidhika Shakya offers AI-powered digital marketing consultation and personalised strategies for small and medium-sized businesses.
+When you’re busy running a business, it’s hard to know where to begin with marketing. Prasidhika Shakya offers [AI-powered digital marketing consultation and personalised strategies](/services#strategy) for small and medium-sized businesses.
 
-She can help you plan your marketing around your goals and resources, improve your social media and content, use AI tools sensibly and bring in more enquiries and customers. This works whether you’re just starting out or trying to improve what you already do.
+She can help you plan your marketing around your goals and resources, [improve your social media and content](/services#social), use AI tools sensibly and bring in more enquiries and customers. This works whether you’re just starting out or trying to improve what you already do.
 
 ## Frequently asked questions
 
